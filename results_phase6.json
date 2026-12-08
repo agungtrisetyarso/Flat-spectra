@@ -1,0 +1,89 @@
+{
+ "coprime_q15": {
+  "q": 15,
+  "sign_cases": 1000,
+  "agree": 1000,
+  "disagree": 0,
+  "hypothesis_true": 123
+ },
+ "coprime_q21": {
+  "q": 21,
+  "sign_cases": 1000,
+  "agree": 1000,
+  "disagree": 0,
+  "hypothesis_true": 102
+ },
+ "coprime_q35": {
+  "q": 35,
+  "sign_cases": 480,
+  "agree": 480,
+  "disagree": 0,
+  "hypothesis_true": 36
+ },
+ "worked_q15": {
+  "gamma": [
+   0,
+   0,
+   0,
+   -1,
+   0,
+   0,
+   -1,
+   0,
+   0,
+   -1,
+   0,
+   0,
+   -1,
+   0,
+   0
+  ],
+  "orbit_moduli": {
+   "15": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "5": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "3": [
+    4.0,
+    4.0
+   ]
+  },
+  "plus_branch": false,
+  "minus_branch": true,
+  "reconstructed": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ "certification_margins": {
+  "nonzero_min": null,
+  "zero_max": 0.0,
+  "gap_min": null,
+  "decisions": 0
+ }
+}

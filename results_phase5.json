@@ -1,0 +1,57 @@
+{
+ "prime_auto": 0,
+ "q9_family": [
+  true,
+  [
+   2,
+   0,
+   0,
+   -1,
+   0,
+   0,
+   -1,
+   0,
+   0
+  ]
+ ],
+ "tower": {
+  "f411": false,
+  "f1011": true
+ },
+ "phase_twisted_values": [
+  true,
+  [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ ],
+ "sign_twist": {
+  "tower_passing": 0,
+  "q9_passing": 8,
+  "q9_gamma": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ "q9_01": 0,
+ "certification_margins": {
+  "nonzero_min": null,
+  "zero_max": 0.0,
+  "gap_min": null,
+  "decisions": 0
+ }
+}

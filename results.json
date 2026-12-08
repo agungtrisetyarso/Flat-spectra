@@ -1,0 +1,320 @@
+{
+ "self_conjugacy": {
+  "3": true,
+  "5": true,
+  "7": false,
+  "9": true,
+  "11": true,
+  "13": true,
+  "15": false,
+  "17": true,
+  "19": true,
+  "21": false,
+  "23": false,
+  "25": true,
+  "27": true,
+  "29": true,
+  "31": false,
+  "33": true,
+  "35": false,
+  "37": true,
+  "39": false,
+  "41": true,
+  "43": true,
+  "45": false,
+  "47": false,
+  "49": false
+ },
+ "examples": {
+  "E1_q3": {
+   "norm_flat": true,
+   "c": 4,
+   "spectral_flat": false,
+   "congruence": false,
+   "two_primitive": true
+  },
+  "E1_q5": {
+   "norm_flat": true,
+   "c": 4,
+   "spectral_flat": false,
+   "congruence": false,
+   "two_primitive": true
+  },
+  "E1_q7": {
+   "norm_flat": true,
+   "c": 4,
+   "spectral_flat": false,
+   "congruence": false,
+   "two_primitive": true
+  },
+  "E2_q3": {
+   "norm_flat": true,
+   "c": 16,
+   "spectral_flat": false,
+   "interference_zero": false,
+   "congruence": false
+  },
+  "E3_q3": {
+   "spectral_flat": true,
+   "c": 36,
+   "lam": -6,
+   "congruence": true,
+   "all_odd": true
+  },
+  "E3p_q3": {
+   "spectral_flat": true,
+   "c": 4,
+   "lam": 10,
+   "congruence": true
+  },
+  "E4_q3_full": {
+   "spectral_flat": true,
+   "c": 9,
+   "trivial_level": 9,
+   "fully_flat": true,
+   "c_odd": true
+  },
+  "E5_q7_sharp": {
+   "alpha": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "beta": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "spectral_flat": true,
+   "c": 4,
+   "self_conjugate": false,
+   "two_primitive": true,
+   "congruence": false
+  },
+  "E6_q9_composite": {
+   "spectral_flat": true,
+   "c": 9,
+   "alpha_const": false,
+   "beta_const": false,
+   "self_conjugate": true,
+   "c_odd": true
+  },
+  "E7_q7_legendre": {
+   "u_lags_equal": true,
+   "u0": 3,
+   "lag": 1,
+   "two_dim_level": 8.000000000000002,
+   "eps_level": 0
+  }
+ },
+ "census": [
+  {
+   "q": 3,
+   "box": [
+    -3,
+    3
+   ],
+   "pairs": 117649,
+   "sieved": 1867,
+   "label": "",
+   "self_conjugate": true,
+   "norm_flat": 1860,
+   "spectral_flat": 312,
+   "norm_only": 1548,
+   "norm_only_congr_violations": 666,
+   "spectral_congr_violations": 0,
+   "non_channel_homogeneous": 0,
+   "spectral_dichotomy_failures": 0,
+   "examples": {
+    "norm_only_viol": [
+     [
+      -3,
+      -3,
+      0
+     ],
+     [
+      -2,
+      1,
+      1
+     ],
+     36
+    ],
+    "sf_viol": null,
+    "nonhom": null,
+    "sf_mixed": null
+   }
+  },
+  {
+   "q": 5,
+   "box": [
+    -2,
+    2
+   ],
+   "pairs": 9765625,
+   "sieved": 3605,
+   "label": "",
+   "self_conjugate": true,
+   "norm_flat": 3600,
+   "spectral_flat": 200,
+   "norm_only": 3400,
+   "norm_only_congr_violations": 1250,
+   "spectral_congr_violations": 0,
+   "non_channel_homogeneous": 2600,
+   "spectral_dichotomy_failures": 0,
+   "examples": {
+    "norm_only_viol": [
+     [
+      -2,
+      -2,
+      -1,
+      1,
+      -1
+     ],
+     [
+      -2,
+      1,
+      -1,
+      1,
+      2
+     ],
+     36
+    ],
+    "sf_viol": null,
+    "nonhom": [
+     [
+      2,
+      2,
+      1,
+      0,
+      1
+     ],
+     [
+      2,
+      1,
+      -1,
+      1,
+      -2
+     ],
+     25
+    ],
+    "sf_mixed": null
+   }
+  },
+  {
+   "q": 7,
+   "box": [
+    -1,
+    1
+   ],
+   "pairs": 4782969,
+   "sieved": 1025,
+   "label": "",
+   "self_conjugate": false,
+   "norm_flat": 1022,
+   "spectral_flat": 140,
+   "norm_only": 882,
+   "norm_only_congr_violations": 490,
+   "spectral_congr_violations": 56,
+   "non_channel_homogeneous": 0,
+   "spectral_dichotomy_failures": 0,
+   "examples": {
+    "norm_only_viol": [
+     [
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      1
+     ],
+     [
+      -1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     16
+    ],
+    "sf_viol": [
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      -1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     4
+    ],
+    "nonhom": null,
+    "sf_mixed": null
+   }
+  }
+ ],
+ "ds": [
+  {
+   "q": 3,
+   "candidates": 14,
+   "nontrivial": 0,
+   "witnesses": []
+  },
+  {
+   "q": 5,
+   "candidates": 22,
+   "nontrivial": 0,
+   "witnesses": []
+  },
+  {
+   "q": 7,
+   "candidates": 30,
+   "nontrivial": 0,
+   "witnesses": []
+  },
+  {
+   "q": 9,
+   "candidates": 38,
+   "nontrivial": 0,
+   "witnesses": []
+  },
+  {
+   "q": 11,
+   "candidates": 46,
+   "nontrivial": 0,
+   "witnesses": []
+  },
+  {
+   "q": 13,
+   "candidates": 54,
+   "nontrivial": 0,
+   "witnesses": []
+  }
+ ],
+ "certification_margins": {
+  "nonzero_min": 1.9999999999999996,
+  "zero_max": 1.9984014443252818e-14,
+  "gap_min": 0.00010412328196584757,
+  "decisions": 12159
+ }
+}
