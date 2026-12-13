@@ -1,0 +1,41 @@
+{
+ "census_q9_C1": {
+  "NF": 594,
+  "coprime_m": 270,
+  "coprime_m_congruence_ok": 270,
+  "p_divides_m": 324,
+  "p_divides_m_congruence_fails": 324
+ },
+ "coprime_level": {
+  "9": {
+   "profiles": 138,
+   "satisfy_plain": 48,
+   "universal_built_certified": 48,
+   "agrees_with_cor610": "n/a"
+  },
+  "25": {
+   "profiles": 167,
+   "satisfy_plain": 39,
+   "universal_built_certified": 39,
+   "agrees_with_cor610": "n/a"
+  },
+  "15": {
+   "profiles": 672,
+   "satisfy_plain": 52,
+   "universal_built_certified": 52,
+   "agrees_with_cor610": 672
+  },
+  "21": {
+   "profiles": 376,
+   "satisfy_plain": 26,
+   "universal_built_certified": 26,
+   "agrees_with_cor610": 376
+  },
+  "35": {
+   "profiles": 567,
+   "satisfy_plain": 25,
+   "universal_built_certified": 25,
+   "agrees_with_cor610": 567
+  }
+ }
+}

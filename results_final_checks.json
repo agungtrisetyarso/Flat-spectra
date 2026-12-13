@@ -1,0 +1,42 @@
+{
+ "ex66_values": {
+  "on9": [
+   1
+  ],
+  "on3": [
+   -2
+  ]
+ },
+ "ex66_symmetric_element_level": 9,
+ "ex66_spectrally_flat": null,
+ "remark85_sum_uw_vector": [
+  9,
+  2,
+  2,
+  2,
+  2
+ ],
+ "remark85_uw_constant": true,
+ "coprime_realization": {
+  "15": {
+   "profiles": 783,
+   "predicted_realizable": 85,
+   "built_and_certified": 85
+  },
+  "21": {
+   "profiles": 783,
+   "predicted_realizable": 59,
+   "built_and_certified": 59
+  },
+  "35": {
+   "profiles": 783,
+   "predicted_realizable": 37,
+   "built_and_certified": 37
+  },
+  "55": {
+   "profiles": 783,
+   "predicted_realizable": 37,
+   "built_and_certified": 37
+  }
+ }
+}
