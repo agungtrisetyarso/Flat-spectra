@@ -1,0 +1,93 @@
+{
+ "q27_m5_(4,1,1)": {
+  "T0": 32,
+  "T1": -4,
+  "criterion": false
+ },
+ "random": {
+  "9": {
+   "built": 93,
+   "coprime": 60,
+   "coprime_ok": 60,
+   "noncoprime": 33,
+   "noncoprime_fail": 0,
+   "constructive_tested": 149,
+   "constructive_ok": 149,
+   "nonsymmetric_channels": 54
+  },
+  "15": {
+   "built": 21,
+   "coprime": 8,
+   "coprime_ok": 8,
+   "noncoprime": 13,
+   "noncoprime_fail": 0,
+   "constructive_tested": 55,
+   "constructive_ok": 55,
+   "nonsymmetric_channels": 13
+  },
+  "21": {
+   "built": 14,
+   "coprime": 8,
+   "coprime_ok": 8,
+   "noncoprime": 6,
+   "noncoprime_fail": 0,
+   "constructive_tested": 39,
+   "constructive_ok": 39,
+   "nonsymmetric_channels": 10
+  },
+  "25": {
+   "built": 37,
+   "coprime": 24,
+   "coprime_ok": 24,
+   "noncoprime": 13,
+   "noncoprime_fail": 0,
+   "constructive_tested": 110,
+   "constructive_ok": 110,
+   "nonsymmetric_channels": 22
+  },
+  "27": {
+   "built": 14,
+   "coprime": 2,
+   "coprime_ok": 2,
+   "noncoprime": 12,
+   "noncoprime_fail": 0,
+   "constructive_tested": 33,
+   "constructive_ok": 33,
+   "nonsymmetric_channels": 11
+  },
+  "45": {
+   "built": 0,
+   "coprime": 0,
+   "coprime_ok": 0,
+   "noncoprime": 0,
+   "noncoprime_fail": 0,
+   "constructive_tested": 5,
+   "constructive_ok": 5,
+   "nonsymmetric_channels": 0
+  },
+  "63": {
+   "built": 0,
+   "coprime": 0,
+   "coprime_ok": 0,
+   "noncoprime": 0,
+   "noncoprime_fail": 0,
+   "constructive_tested": 7,
+   "constructive_ok": 7,
+   "nonsymmetric_channels": 0
+  }
+ },
+ "tower_plus_branch": {
+  "p3k3": {
+   "tested": 1240,
+   "agree": 1240
+  },
+  "p3k4": {
+   "tested": 1240,
+   "agree": 1240
+  },
+  "p5k3": {
+   "tested": 1488,
+   "agree": 1488
+  }
+ }
+}
